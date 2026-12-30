@@ -2,6 +2,8 @@
 
 **Аналитик данных.** Собираю дашборды в Power BI и Tableau, пишу запросы на SQL и анализирую данные в Python и Excel. Довожу анализ до выводов и рекомендаций, понятных бизнесу.
 
+Использую ИИ (Claude) для автоматизации рутинных задач аналитики: ставлю задачу, проверяю расчёты и отвечаю за итоговые выводы.
+
 ![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square) ![DAX](https://img.shields.io/badge/DAX-1F4E79?style=flat-square) ![Power Query](https://img.shields.io/badge/Power%20Query-217346?style=flat-square) ![Tableau](https://img.shields.io/badge/Tableau-E97627?style=flat-square) ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![pandas](https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white) ![Excel](https://img.shields.io/badge/Excel-217346?style=flat-square)
 
 ## Главный проект
