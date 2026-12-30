@@ -20,6 +20,7 @@
 | [Superstore](https://github.com/akbayan4work-cyber/superstore-dashboard-tableau) | интерактивный дашборд о продажах, прибыли и возвратах | Tableau |
 | [Анализ продаж 2018–2021](https://github.com/akbayan4work-cyber/Sales_Analysis) | где сеть в США зарабатывает, а где теряет прибыль | Power BI, DAX |
 | [Bikeshare](https://github.com/akbayan4work-cyber/Bikeshare_Analysis_Report) | 1,9 млн поездок на прокатных велосипедах | Power BI, DAX |
+| [Employees Insights](https://github.com/akbayan4work-cyber/employees-dashboard-metabase) | численность, зарплаты и карьера сотрудников на четырёх вкладках | Metabase, SQL (MySQL) |
 | [Клиенты ритейла](https://github.com/akbayan4work-cyber/retail-analytics-sql) | постоянные покупатели, продажи по месяцам, возрастные группы | SQL (MySQL) |
 | [Аналитика персонала](https://github.com/akbayan4work-cyber/employees-analytics-sql) | зарплаты и карьера сотрудников: оконные функции, процедуры | SQL (MySQL) |
 | [Продуктовые метрики и A/B-тесты](https://github.com/akbayan4work-cyber/analytical-test-cases) | MAU, retention, ARPU и проверка гипотез | SQL, Python |
