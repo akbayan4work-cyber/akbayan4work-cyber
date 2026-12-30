@@ -21,7 +21,7 @@
 | [Анализ продаж 2018–2021](https://github.com/akbayan4work-cyber/Sales_Analysis) | где сеть в США зарабатывает, а где теряет прибыль | Power BI, DAX |
 | [Bikeshare](https://github.com/akbayan4work-cyber/Bikeshare_Analysis_Report) | 1,9 млн поездок на прокатных велосипедах | Power BI, DAX |
 | [Клиенты ритейла](https://github.com/akbayan4work-cyber/retail-analytics-sql) | постоянные покупатели, продажи по месяцам, возрастные группы | SQL (MySQL) |
-| [Аналитика персонала](https://github.com/akbayan4work-cyber/employees-analytics-sql) | зарплаты и карьера 300 тысяч сотрудников: оконные функции, процедуры | SQL (MySQL) |
+| [Аналитика персонала](https://github.com/akbayan4work-cyber/employees-analytics-sql) | зарплаты и карьера сотрудников: оконные функции, процедуры | SQL (MySQL) |
 | [Продуктовые метрики и A/B-тесты](https://github.com/akbayan4work-cyber/analytical-test-cases) | MAU, retention, ARPU и проверка гипотез | SQL, Python |
 | [Разведочный анализ продаж](https://github.com/akbayan4work-cyber/exploratory-data-analysis-python) | динамика, выбросы и связь спроса с погодой | Python, pandas |
 | [Игровые гильдии](https://github.com/akbayan4work-cyber/game-guilds-clustering-python) | кластеризация 965 гильдий по активности и платежам | Python, scikit-learn |
